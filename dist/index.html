@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paulo Potapov — Engineering Portfolio</title>
+<meta name="description" content="Paulo Potapov — AI, machine learning and software engineering. Independent engineering projects in robotics and biomedical imaging.">
+<meta name="theme-color" content="#f5f6f8"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="nav-wrap">
+<a href="#home" class="brand"><span class="monogram">pp<span>.</span></span><span>Paulo Potapov</span></a>
+<nav aria-label="Main navigation"><a href="#projects" data-i="navProjects">Projects</a><a href="#about" data-i="navAbout">About</a><a href="#stack" data-i="navStack">Skills</a><a href="#contact" data-i="navContact">Contact</a></nav>
+<div class="controls"><div class="language" aria-label="Language"><button type="button" class="lang active" data-lang="en" aria-pressed="true">EN</button><button type="button" class="lang" data-lang="pt" aria-pressed="false">PT</button></div><button id="theme" class="theme" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button></div>
+</div></header>
+<main id="main">
+<section class="hero wrap" id="home">
+<div class="hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span><span data-i="role">AI · Machine Learning · Software Engineering</span></p>
+<h1 data-i="heroTitle">Building software<br>for <em>intelligent<br class="desktop"> systems.</em></h1>
+<p class="intro" data-i="heroDesc">I'm Paulo Potapov. I develop software at the intersection of robotics, machine learning and healthcare — from the underlying architecture to the interface people use.</p>
+<div class="hero-actions"><a class="btn primary" href="#projects" data-i="seeProjects">Explore my projects</a><a class="btn secondary" href="https://github.com/paulopotapov" target="_blank" rel="noopener">GitHub <span class="external">↗</span></a></div>
+</div>
+<aside class="hero-art" aria-label="Project screenshot, PharmaBot">
+<div class="art-top"><span class="art-mark"><span></span> FIELD NOTES / ENGINEERING</span><span class="art-index">PP</span></div>
+<div class="hero-shot"><img src="assets/pharmabot.png" alt="PharmaBot application showing the robot digital twin and telemetry" width="1440" height="900"></div>
+<div class="art-bottom"><div><strong>PharmaBot</strong><small data-i="artCaption">Digital twin &amp; predictive intelligence</small></div><span class="art-tag" data-i="artTag">Project interface</span></div>
+</aside>
+</section>
+<section class="work-section wrap" id="projects">
+<div class="section-top"><div><p class="eyebrow section-label" data-i="workLabel">THE PORTFOLIO</p><h2 data-i="workTitle">Engineering Projects.</h2></div><p data-i="workIntro">Three independently developed systems, with working implementations, technical documentation and reproducible experiments.</p></div>
+<div class="projects" id="project-grid"></div>
+</section>
+<section id="about" class="about-section"><div class="wrap about-grid"><div><p class="eyebrow section-label" data-i="aboutLabel">ABOUT ME</p><h2 data-i="aboutTitle">Curiosity drives me.<br>Building gives it purpose.</h2><p data-i="aboutBody">Technology inspires me because it turns ideas into something useful. I'm particularly drawn to intelligent systems that connect the digital and physical worlds, and to software that supports people in meaningful ways.</p><p data-i="aboutBody2">Alongside my independent engineering projects, my professional work has involved robotics and biomedical imaging: from ROS 2 navigation and sensor integration to numerical processing, computer vision and machine learning.</p></div><div class="principles"><div><span class="principle-symbol">⌘</span><div><h3 data-i="p1t">Systems thinking</h3><p data-i="p1d">Design modular, observable software with explicit interfaces and clear boundaries.</p></div></div><div><span class="principle-symbol">∑</span><div><h3 data-i="p2t">Evidence over assumptions</h3><p data-i="p2d">Measure, compare and document results; distinguish simulation from real-world validation.</p></div></div><div><span class="principle-symbol">⟲</span><div><h3 data-i="p3t">Continuous learning</h3><p data-i="p3d">Explore new approaches and make thoughtful tradeoffs through experiments and iteration.</p></div></div></div></div></section>
+<section class="wrap stack-section" id="stack"><div class="section-top"><div><p class="eyebrow section-label" data-i="stackLabel">MY TOOLKIT</p><h2 data-i="stackTitle">Technologies &amp; skills.</h2></div><p data-i="stackIntro">Tools and engineering practices used across my projects and professional work.</p></div><div class="skill-grid" id="skill-grid"></div></section>
+<section class="wrap contact-section" id="contact"><div class="contact-inner"><div><p class="eyebrow" data-i="contactLabel">LET'S CONNECT</p><h2 data-i="contactTitle">Interested in<br>working together?</h2><p data-i="contactText">I'm interested in opportunities in AI Engineering, Machine Learning Engineering and Software Engineering, particularly in robotics and healthcare.</p></div><div class="contact-actions"><a class="btn contact-btn" href="https://github.com/paulopotapov" target="_blank" rel="noopener" data-i="githubContact">Find me on GitHub</a><a class="contact-link" href="mailto:paulopotapov.dev@gmail.com" data-i="emailContact">Send an email</a></div></div></section>
+</main>
+<footer class="wrap footer"><span>© 2026 Paulo Potapov</span><a href="#home" data-i="top">Back to top ↑</a></footer>
+<dialog id="case-dialog" aria-label="Engineering project details"><div class="dialog-inner"><div class="dialog-top"><span data-i="caseLabel">PROJECT DETAIL</span><button type="button" id="close" aria-label="Close project details">×</button></div><div id="case-content"></div></div></dialog>
+</body></html>
