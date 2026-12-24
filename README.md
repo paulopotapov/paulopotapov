@@ -30,16 +30,15 @@ Development and robotics environments:
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 
-## Professional projects
+## Featured engineering projects
 
-These projects are hosted in their original repositories.
+Selected projects spanning robotics software, predictive maintenance, machine learning and biomedical imaging. Each link opens the specific module in its repository.
 
-| Project | Focus | Repository |
+| Project | Focus | Source code |
 | --- | --- | --- |
-| **PharmaRobot** | Mobile robotics; differential drive AMR | [Explore PharmaRobot](https://github.com/geralmedrobots/MiguelRodrigues) |
-| **UltraBot — AGV Platform** | ROS 2 AGV platform for medical and hospital environments | [Explore the AGV platform](https://github.com/geralmedrobots/ultrabot_coding_robtic) |
-| **UltraBot — Autonomous Navigation** | Autonomous navigation | [Explore autonomous navigation](https://github.com/geralmedrobots/Miguel_Robo) |
-| **BioVision — Biomedical Imaging** | Biomedical imaging | [Explore BioVision](https://github.com/geralmedrobots/deepvision) |
+| **ultrabotOS — Robot Fleet Management** | Linux-based robot software supervision, signed application updates, staged fleet rollouts and recovery; validated with virtual robots | [Explore ultrabotOS](https://github.com/paulopotapov/UltraBot/tree/main/ultrabotOS) |
+| **PharmaBot — Predictive Intelligence** | Digital twins, simulated fleet telemetry, remaining-useful-life prediction and predictive maintenance with ML | [Explore Predictive Intelligence](https://github.com/paulopotapov/PharmaBot/tree/main/pharmabot-predictive-intelligence) |
+| **BioVision — Inference Lab** | Biomedical imaging research, synthetic spectral data, model benchmarking and CPU inference optimization; not clinically validated | [Explore Inference Lab](https://github.com/paulopotapov/DeepVision/tree/main/inference-lab) |
 
 ## Personal project · MyVita
 
