@@ -30,9 +30,9 @@ Development and robotics environments:
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 
-## Featured engineering projects
+## Independent Engineering Projects
 
-Selected projects spanning robotics software, predictive maintenance, machine learning and biomedical imaging. Each link opens the specific module in its repository.
+Independently developed projects spanning robotics software, predictive maintenance, machine learning and biomedical imaging. Each link opens the specific module in its repository.
 
 | Project | Focus | Source code |
 | --- | --- | --- |
